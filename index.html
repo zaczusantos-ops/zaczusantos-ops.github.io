@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isaac Santos (@zaczusantos-ops) — Astrophysics, Scientific Olympiads &amp; Simulations</title>
+  <meta name="description" content="Academic & scientific olympiads portfolio of Isaac Santos (@zaczusantos-ops): IOAA 2026 Team Brazil, astrophysics simulations, physics labs, NASA Space Apps & engineering tools." />
+  <meta name="theme-color" content="#0B1020" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Isaac Santos — Deep Space Observatory &amp; Scientific Portfolio" />
+  <meta property="og:description" content="IOAA 2026 Team Brazil (Top 5) · Astrophysics simulations, Physics Olympiad tools, NASA Space Apps &amp; Leadership." />
+  <meta property="og:url" content="https://zaczusantos-ops.github.io/" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Pular para o conteúdo principal</a>
+
+  <!-- Subtle deep-space starfield canvas (honors prefers-reduced-motion) -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="nebula-backdrop" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Isaac Santos Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28">
+            <ellipse cx="16" cy="16" rx="12" ry="5" transform="rotate(-26 16 16)" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+            <circle cx="16" cy="16" r="5" fill="#0B1020" stroke="#818CF8" stroke-width="1.8"/>
+            <circle cx="25" cy="10" r="2" fill="#F59E0B"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Isaac Santos</span>
+          <span class="brand-coords">3°43'S · 38°32'W</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#honors" data-i18n="nav_honors">Olimpíadas</a>
+        <a href="#projects" data-i18n="nav_projects">Projetos</a>
+        <a href="#leadership" data-i18n="nav_leadership">Liderança</a>
+        <a href="#observation" data-i18n="nav_observation">Observação</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT-BR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn-icon-github" href="https://github.com/zaczusantos-ops" target="_blank" rel="noopener noreferrer" aria-label="GitHub @zaczusantos-ops">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="dot-amber" aria-hidden="true"></span>
+            <span data-i18n="hero_pill">IOAA 2026 · Equipe Nacional Brasileira (Top 5)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Isaac Santos
+            <span class="hero-handle">@zaczusantos-ops</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero_lead">
+            Estudante do Ensino Médio em Fortaleza (CE), dedicado a Astrofísica, Física, Olimpíadas Científicas, simulações computacionais e ferramentas abertas de educação científica.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="cta_projects">Explorar Projetos Interativos</a>
+            <a href="https://github.com/zaczusantos-ops" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="cta_github">Ver Perfil no GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- Observatory Orbital Motif Card -->
+        <aside class="hero-observatory" aria-label="Academic Telemetry">
+          <div class="orbit-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 200" width="280" height="200">
+              <defs>
+                <linearGradient id="hRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38BDF8"/>
+                  <stop offset="55%" stop-color="#818CF8"/>
+                  <stop offset="100%" stop-color="#F59E0B"/>
+                </linearGradient>
+              </defs>
+              <circle cx="140" cy="100" r="82" fill="none" stroke="#94A3B8" stroke-opacity="0.14" stroke-dasharray="3 5"/>
+              <circle cx="140" cy="100" r="54" fill="none" stroke="#94A3B8" stroke-opacity="0.14"/>
+              <ellipse cx="140" cy="100" rx="108" ry="38" transform="rotate(-20 140 100)" fill="none" stroke="url(#hRing)" stroke-width="1.6"/>
+              <ellipse cx="140" cy="100" rx="76" ry="26" transform="rotate(24 140 100)" fill="none" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.1"/>
+              <circle cx="140" cy="100" r="20" fill="#060914" stroke="#38BDF8" stroke-width="1.8"/>
+              <circle cx="140" cy="100" r="24" fill="none" stroke="#F59E0B" stroke-opacity="0.4"/>
+              <circle cx="232" cy="68" r="4.5" fill="#38BDF8"/>
+              <circle cx="72" cy="122" r="3.5" fill="#F59E0B"/>
+              <circle cx="182" cy="128" r="3" fill="#818CF8"/>
+            </svg>
+          </div>
+          <div class="telemetry-grid">
+            <div class="telemetry-item">
+              <span class="telemetry-value">IOAA 2026</span>
+              <span class="telemetry-label" data-i18n="stat_ioaa">Top 5 Brasil</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-value">6</span>
+              <span class="telemetry-label" data-i18n="stat_apps">Apps Web ao Vivo</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-value">164</span>
+              <span class="telemetry-label" data-i18n="stat_physics">Tópicos de Física</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-value">5+</span>
+              <span class="telemetry-label" data-i18n="stat_initiatives">Iniciativas &amp; Guias</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Academic & Olympiad Honors -->
+    <section id="honors" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="honors_tag">TRAJETÓRIA ACADÊMICA</span>
+          <h2 class="section-title" data-i18n="honors_title">Olimpíadas Científicas &amp; Reconhecimentos</h2>
+          <p class="section-desc" data-i18n="honors_desc">
+            Formação olímpica interdisciplinar em Astronomia, Astrofísica, Física, Química, Matemática e Linguística no Colégio Ari de Sá Aldeota (Fortaleza/CE).
+          </p>
+        </div>
+
+        <div class="honors-grid">
+          <article class="honor-card accent-amber">
+            <div class="honor-meta">
+              <span class="honor-badge">2026</span>
+              <span class="honor-domain" data-i18n="h1_domain">Astronomia &amp; Astrofísica</span>
+            </div>
+            <h3 data-i18n="h1_title">IOAA 2026 — Equipe Oficial do Brasil</h3>
+            <p data-i18n="h1_desc">
+              Selecionado entre os 5 estudantes que representaram o Brasil na equipe nacional oficial da International Olympiad on Astronomy and Astrophysics (IOAA 2026).
+            </p>
+          </article>
+
+          <article class="honor-card accent-cyan">
+            <div class="honor-meta">
+              <span class="honor-badge">2026</span>
+              <span class="honor-domain" data-i18n="h2_domain">Química</span>
+            </div>
+            <h3 data-i18n="h2_title">Olimpíada Ibero-Americana de Química (OIAQ)</h3>
+            <p data-i18n="h2_desc">
+              Conquistou convocação oficial para representar o Brasil na Olimpíada Ibero-Americana de Química de 2026, não podendo comparecer devido a uma colisão de datas.
+            </p>
+          </article>
+
+          <article class="honor-card accent-indigo">
+            <div class="honor-meta">
+              <span class="honor-badge">Nov 2026</span>
+              <span class="honor-domain" data-i18n="h3_domain">Exploração Espacial</span>
+            </div>
+            <h3 data-i18n="h3_title">NASA Space Apps Challenge</h3>
+            <p data-i18n="h3_desc">
+              Desenvolvimento de navegador 3D de locais de pouso no Polo Sul Lunar com topografia NASA LRO/LOLA, efemérides SPICE, iluminação solar e janelas de comunicação.
+            </p>
+          </article>
+
+          <article class="honor-card accent-slate">
+            <div class="honor-meta">
+              <span class="honor-badge" data-i18n="h4_badge">Contínuo</span>
+              <span class="honor-domain" data-i18n="h4_domain">Domínios Olímpicos</span>
+            </div>
+            <h3 data-i18n="h4_title">Física, Matemática &amp; Linguística</h3>
+            <p data-i18n="h4_desc">
+              Preparação ativa e multidisciplinar em Física (TBF, OBF/IPhO, OCF, SOIF), Astronomia (OBA/IOAA), Química, Matemática e Olimpíada de Linguística (OBL/IOL).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filterable Project Showcase -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-tag" data-i18n="projects_tag">LABORATÓRIO &amp; CÓDIGO ABERTO</span>
+            <h2 class="section-title" data-i18n="projects_title">Simulações Interativas &amp; Projetos</h2>
+            <p class="section-desc" data-i18n="projects_desc">
+              Aplicações científicas rodando direto no navegador via GitHub Pages e utilitários de engenharia em Python, TypeScript e WebGL/Three.js.
+            </p>
+          </div>
+          <div class="project-counter" aria-live="polite">
+            <span id="visible-count">8</span>
+            <span data-i18n="projects_showing">projetos</span>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Project category filters">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true" data-i18n="filter_all">Todos</button>
+          <button type="button" class="filter-pill" data-filter="astro" aria-pressed="false" data-i18n="filter_astro">Astrofísica &amp; Espaço</button>
+          <button type="button" class="filter-pill" data-filter="physics" aria-pressed="false" data-i18n="filter_physics">Física &amp; Olimpíadas</button>
+          <button type="button" class="filter-pill" data-filter="engineering" aria-pressed="false" data-i18n="filter_engineering">Imagem, Broadcast &amp; Sistemas</button>
+        </div>
+
+        <!-- Rendered dynamically by app.js for crisp live bilingual & filter reactivity -->
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Leadership, Outreach & Editorial Coordination -->
+    <section id="leadership" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" data-i18n="lead_tag">IMPACTO &amp; COMUNIDADE</span>
+          <h2 class="section-title" data-i18n="lead_title">Liderança, Divulgação Científica &amp; Projetos Editoriais</h2>
+        </div>
+
+        <div class="leadership-grid">
+          <article class="lead-card">
+            <div class="lead-top">
+              <span class="lead-role" data-i18n="l1_role">Vice-Presidente</span>
+              <a class="lead-ext" href="https://pitagoricos.com.br" target="_blank" rel="noopener noreferrer">pitagoricos.com.br ↗</a>
+            </div>
+            <h3>Pitagóricos</h3>
+            <p data-i18n="l1_desc">
+              Organização educacional dedicada a democratizar o acesso às olimpíadas científicas no Brasil. Coordenação de processos seletivos em 5 departamentos (Física, Astronomia, Matemática, Química e Mídia) e laboratórios virtuais (Astrolab e Chemlab).
+            </p>
+          </article>
+
+          <article class="lead-card">
+            <div class="lead-top">
+              <span class="lead-role" data-i18n="l2_role">Astronomia &amp; Mídia</span>
+            </div>
+            <h3>NOIC — Núcleo Olímpico de Incentivo ao Conhecimento</h3>
+            <p data-i18n="l2_desc">
+              Atuação nos departamentos de Astronomia e Mídia, incluindo autoria de problemas olímpicos inéditos de cosmologia, materiais acadêmicos e divulgação científica para estudantes em todo o país.
+            </p>
+          </article>
+
+          <article class="lead-card">
+            <div class="lead-top">
+              <span class="lead-role" data-i18n="l3_role">Coordenador Geral</span>
+            </div>
+            <h3>AO Guide <span class="muted-sub">(Astronomy Olympiad Guide)</span></h3>
+            <p data-i18n="l3_desc">
+              Coordenação geral da edição trilíngue em LaTeX (português, inglês e espanhol) e da revisão colaborativa da versão em português (224 páginas) com equipe de 12 revisores no Overleaf.
+            </p>
+          </article>
+
+          <article class="lead-card">
+            <div class="lead-top">
+              <span class="lead-role" data-i18n="l4_role">Colaborador Editorial</span>
+            </div>
+            <h3>Diagoras</h3>
+            <p data-i18n="l4_desc">
+              Colaboração na construção de guias estruturados de preparação olímpica, organizando trilhas de estudo progressivas e referências bibliográficas para estudantes autodidatas.
+            </p>
+          </article>
+
+          <article class="lead-card">
+            <div class="lead-top">
+              <span class="lead-role" data-i18n="l5_role">Fundador &amp; Líder</span>
+            </div>
+            <h3>Pindoramar</h3>
+            <p data-i18n="l5_desc">
+              Coletivo nacional de fotografia documental e fotojornalismo voltado a jovens fotógrafos com menos de 20 anos no Brasil, esteticamente inspirado em <em>The Americans</em>, de Robert Frank.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Observational Astronomy & Astrophotography -->
+    <section id="observation" class="section">
+      <div class="container">
+        <div class="observation-banner">
+          <div class="observation-copy">
+            <span class="section-tag" data-i18n="obs_tag">ASTRONOMIA OBSERVACIONAL &amp; ASTROFOTOGRAFIA</span>
+            <h2 class="section-title" data-i18n="obs_title">Do Cálculo Teórico ao Telescópio</h2>
+            <p data-i18n="obs_desc">
+              Além da modelagem computacional e da preparação olímpica, pratico astronomia observacional e astrofotografia com telescópio — registrando a Lua, Júpiter e suas luas galileanas, e objetos de céu profundo como a Nebulosa de Órion (M42) e a Nebulosa da Lagoa (M8).
+            </p>
+          </div>
+          <div class="targets-grid" aria-label="Observed Astronomical Targets">
+            <div class="target-chip">
+              <span class="target-code">SOL-IIIa</span>
+              <span class="target-name" data-i18n="t_moon">Lua</span>
+            </div>
+            <div class="target-chip">
+              <span class="target-code">SOL-V</span>
+              <span class="target-name" data-i18n="t_jupiter">Júpiter &amp; Luas</span>
+            </div>
+            <div class="target-chip">
+              <span class="target-code">MESSIER 42</span>
+              <span class="target-name" data-i18n="t_m42">Nebulosa de Órion</span>
+            </div>
+            <div class="target-chip">
+              <span class="target-code">MESSIER 8</span>
+              <span class="target-name" data-i18n="t_m8">Nebulosa da Lagoa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Isaac Santos · <code>@zaczusantos-ops</code></p>
+        <p class="footer-sub" data-i18n="footer_sub">Fortaleza, Ceará, Brasil · Per Aspera Ad Astra</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/zaczusantos-ops" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://pitagoricos.com.br" target="_blank" rel="noopener noreferrer">Pitagóricos</a>
+        <a href="#top" data-i18n="back_top">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
